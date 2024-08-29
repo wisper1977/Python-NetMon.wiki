@@ -1,4 +1,4 @@
-Welcome to the Python-NetMon wiki!
+Welcome to the Python NetMon wiki!
 
 These features ensure that you can effectively monitor and manage the application's log data, keeping track of important events and maintaining system performance.
 
