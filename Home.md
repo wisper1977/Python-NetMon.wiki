@@ -1,6 +1,12 @@
 Welcome to the Python-NetMon wiki!
 
+These features ensure that you can effectively monitor and manage the application's log data, keeping track of important events and maintaining system performance.
+
 ## Device Management
+* [Acknowledging Alerts](https://github.com/wisper1977/Python-NetMon/wiki/Acknowledging-Alerts)
+* [Adding a New Device](https://github.com/wisper1977/Python-NetMon/wiki/Adding-a-New-Device)
+* [Deleting a Device](https://github.com/wisper1977/Python-NetMon/wiki/Deleting-a-Device)
+* [Editing a Device](https://github.com/wisper1977/Python-NetMon/wiki/Editing-a-Device)
 
 ## Log Viewer
 
