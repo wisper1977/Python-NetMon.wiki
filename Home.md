@@ -3,6 +3,7 @@ Welcome to the Python NetMon wiki!
 These features ensure that you can effectively monitor and manage the application's log data, keeping track of important events and maintaining system performance.
 
 ## Device Management
+Device Management allows you to handle devices within the application, including adding, editing, and deleting devices, as well as managing alerts. This ensures that the devices being monitored are up-to-date and accurately configured for optimal performance.
 
 * [Acknowledging Alerts](https://github.com/wisper1977/Python-NetMon/wiki/Acknowledging-Alerts)
 * [Adding a New Device](https://github.com/wisper1977/Python-NetMon/wiki/Adding-a-New-Device)
@@ -23,5 +24,6 @@ The SysLog Viewer is a feature that allows you to view, filter syslog entries ge
 * [Viewing Syslog](https://github.com/wisper1977/Python-NetMon/wiki/Viewing-Sysogs)
 
 ## Misc
+The Misc section provides additional features and settings, such as keyboard shortcuts, to enhance your overall experience and efficiency while using the application.
 
 * [Keyboard Shortcuts](https://github.com/wisper1977/Python-NetMon/wiki/Keyboard-Shortcuts)
