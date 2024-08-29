@@ -2,6 +2,8 @@ Welcome to the Python NetMon wiki!
 
 These features ensure that you can effectively monitor and manage the application's log data, keeping track of important events and maintaining system performance.
 
+[Version History](https://github.com/wisper1977/Python-NetMon/wiki/Version-History)
+
 ## Device Management
 Device Management allows you to handle devices within the application, including adding, editing, and deleting devices, as well as managing alerts. This ensures that the devices being monitored are up-to-date and accurately configured for optimal performance.
 
