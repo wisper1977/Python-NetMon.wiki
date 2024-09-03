@@ -5,4 +5,4 @@
 4. The log view will be refreshed, showing no entries.
 
 ## Version 1.2.x
-With the introduction of this Version there is no longer a need for this function.
+With the introduction of SQL Database their is no longer a need for this function.
