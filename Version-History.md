@@ -1,5 +1,5 @@
 ## v1.2 - SNMP, SQLLite, Plugins
-**Release Date:** 9/2/2024
+**Release Date:** September 2, 2024
 
 **Core Enhancements**
 
