@@ -38,5 +38,9 @@ The SysLog Viewer is a feature that allows you to view, filter syslog entries ge
 * [Viewing Syslog](https://github.com/wisper1977/Python-NetMon/wiki/Viewing-Sysogs)
 
 ## SpeedTest
+
 ## FTP Server
+The FTP Server feature in our Network Monitoring Tool allows you to quickly set up and manage an FTP server directly from the application. With just a few clicks, you can specify the port, choose a root directory, and start serving files over your network. This feature is perfect for efficiently sharing files and managing file access in your IT infrastructure. Whether you're handling routine file transfers or setting up temporary file storage, the FTP Server feature provides a simple yet powerful solution.
+* [FTP Setup and Use](https://github.com/wisper1977/Python-NetMon/wiki/FTP-Setup-and-Use)
+
 
