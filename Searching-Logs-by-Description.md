@@ -1,5 +1,6 @@
 You can search for specific terms within the log messages to find relevant entries.
 
+## Version 1.1.x and 1.2.x
 1. Open the Syslog Viewer GUI.
 2. Find the "Search Description" input box next to the severity filter.
 3. Enter a keyword or phrase that you want to search for within the log messages. The search is case-insensitive and matches partial terms.
