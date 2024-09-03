@@ -1,4 +1,4 @@
-### v1.1.3.1 - Syslog Server and Minor Enhancements
+## v1.1.3.1 - Syslog Server and Minor Enhancements
 **Release Date:** August 28, 2024
 
 - Bug Fixes: Fixed minor bugs in the user interface and improved the responsiveness.
@@ -8,7 +8,7 @@
   - Syslog Server: Added the capability of using as a Syslog Server.
   - Syslog Viewer: Added a Syslog viewer.
 
-### v1.1.3 - Log Viewer and Minor Enhancements
+## v1.1.3 - Log Viewer and Minor Enhancements
 **Release Date:** May 20, 2024
 
 - Bug Fixes: Fixed minor bugs in the user interface and improved the responsiveness.
@@ -18,7 +18,7 @@
   - Log Viewer: Added a log viewer with filtering, archiving, and clearing capabilities.
   - Alert Sound: Implemented an alert sound for device status changes. Users can acknowledge the alert, and it will clear once the device comes back online.
 
-### v1.1.2 - Error Handling and Logging
+## v1.1.2 - Error Handling and Logging
 **Release Date:** May 10, 2024
 
 Security Enhancements:
@@ -30,7 +30,7 @@ Security Enhancements:
 - GUI Adjustments: Minor updates to the GUI components for better user interaction and error feedback, ensuring a more responsive and user-friendly interface.
 - Code Refinements: Adjusted existing code for better clarity and efficiency, focusing on robust handling of potential runtime exceptions and ensuring the stability of the application.
 
-### v1.1.1 - GUI Update
+## v1.1.1 - GUI Update
 **Release Date:** May 8, 2024
 
 Major Improvements:
@@ -46,7 +46,7 @@ Bug Fixes:
 - Addressed issues where the application could become unresponsive during prolonged network activities.
 - Fixed bugs related to device configuration saving and loading that could cause incorrect data handling.
 
-### v1.1.0 - Major Update
+## v1.1.0 - Major Update
 **Release Date:** April 20, 2024
 
 Major Improvements:
@@ -57,21 +57,21 @@ Major Improvements:
 - Introduced a multi-threaded approach for handling network operations.
 - Added a logging system with file output for troubleshooting.
 
-### v1.0.4 - Additional Features
+## v1.0.4 - Additional Features
 **Release Date:** April 5, 2024
 
 New Features:
 - Implemented device editing and deletion capabilities.
 - Added support for saving device configurations.
 
-### v1.0.3 - User Interface Improvements
+## v1.0.3 - User Interface Improvements
 **Release Date:** March 20, 2024
 
 UI Updates:
 - Enhanced user interface with better layout and navigation.
 - Added color coding to status indicators for devices.
 
-### v1.0.2 - Performance Enhancements
+## v1.0.2 - Performance Enhancements
 **Release Date:** March 15, 2024
 
 - Fixed a bug in the network pinging process where timeouts were not handled correctly.
@@ -79,7 +79,7 @@ UI Updates:
 - Optimized the network ping process for faster response times.
 - Reduced CPU usage during idle periods.
 
-### v1.0.1 - Bug Fixes
+## v1.0.1 - Bug Fixes
 **Release Date:** February 25, 2024
 
 - Minor bug fixes in the configuration management.
@@ -87,7 +87,7 @@ UI Updates:
 - Fixed an issue where ping results were not updating correctly.
 - Minor UI adjustments for better readability.
 
-### v1.0.0 - Initial Release
+## v1.0.0 - Initial Release
 **Release Date:** February 10, 2024
 
 - Features Introduced:
