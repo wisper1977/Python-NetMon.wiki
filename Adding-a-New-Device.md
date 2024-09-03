@@ -12,7 +12,7 @@ To add a new device to the network monitoring list, follow these steps:
 4. After filling out all the fields, click "OK" to add the device to the list.
 5. The device will now appear in the main window with a status of "Pending" until the next refresh, when its status will update based on its response to ping requests.
 
-## Version 1.2
+## Version 1.2.x
 1. Open the application.
 2. Navigate to `Edit > Add Device` from the menu bar.
 3. A dialog box will appear prompting you to enter the device details:
