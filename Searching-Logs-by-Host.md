@@ -1,5 +1,6 @@
 The host search feature allows you to filter logs based on the originating host's IP address or hostname.
 
+## Version 1.1.x and 1.2.x
 1. Open the Syslog Viewer GUI.
 2. Locate the "Search Host" input box next to the description search.
 3. Enter the IP address or hostname you want to filter by.
