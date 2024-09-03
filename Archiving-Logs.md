@@ -5,4 +5,4 @@
 4. The logs will be saved to a file in the selected folder, typically named with the current date and time for easy identification.
 
 ## Version 1.2.x
-With the introduction of SQL Database their is no longer a need for this function.
+With the introduction of SQL Database there is no longer a need for this function.
